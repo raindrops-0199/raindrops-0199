@@ -19,12 +19,40 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate GitHub contribution snake
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#0284c7&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
+            dist/github-snake-dark.svg?color_snake=#38bdf8&color_dots=#28303b,#0e4429,#006d32,#26a641,#39d353
+
+      - name: Scale SVG intrinsic dimensions 2x for Retina displays
+        run: |
+          python3 - <<'PY'
+          import glob, re
+
+          def scale_open_tag(match: re.Match) -> str:
+              tag = match.group(0)
+              has_w = re.search(r'\bwidth="([0-9.]+)"', tag)
+              has_h = re.search(r'\bheight="([0-9.]+)"', tag)
+              if has_w and has_h:
+                  tag = re.sub(r'\bwidth="([0-9.]+)"', lambda m: f'width="{round(float(m.group(1)) * 2)}"', tag, count=1)
+                  tag = re.sub(r'\bheight="([0-9.]+)"', lambda m: f'height="{round(float(m.group(1)) * 2)}"', tag, count=1)
+                  return tag
+              vb = re.search(r'\bviewBox="[^"]*\s([0-9.]+)\s+([0-9.]+)"', tag)
+              if vb:
+                  w = round(float(vb.group(1)) * 2)
+                  h = round(float(vb.group(2)) * 2)
+                  return tag[:-1] + f' width="{w}" height="{h}">'
+              return tag
+
+          for path in glob.glob("dist/*.svg"):
+              with open(path, "r", encoding="utf-8") as f:
+                  content = f.read()
+              updated = re.sub(r"<svg\b[^>]*>", scale_open_tag, content, count=1)
+              with open(path, "w", encoding="utf-8") as f:
+                  f.write(updated)
+          PY
 
       - name: Push snake to output branch
         uses: crazy-max/ghaction-github-pages@v4

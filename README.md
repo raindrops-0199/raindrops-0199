@@ -26,6 +26,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raindrops-0199/raindrops-0199/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raindrops-0199/raindrops-0199/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/raindrops-0199/raindrops-0199/output/github-snake-dark.svg" width="100%" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/raindrops-0199/raindrops-0199/output/github-snake-dark.svg" />
   </picture>
 </div>
