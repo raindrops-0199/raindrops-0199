@@ -1,132 +1,31 @@
-<!--
-### Hi there 👋
-
-**raindrops-0199/raindrops-0199** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ..
--->
- <!--
- [![raindrops-0199's GitHub stats](https://github-readme-stats.vercel.app/api?username=raindrops-0199&theme=transparent)](https://github.com/anuraghazra/github-readme-stats)
- 
- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=raindrops-0199&theme=transparent)](https://github.com/anuraghazra/github-readme-stats)
- -->
-
- <div align="center">
-
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> Hey, I'm raindrops
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Backend+Developer+%7C+AI+Enthusiast;Java+%2B+Python+%2B+C%2B%2B;Building+the+Future+with+Code+%F0%9F%9A%80" alt="Typing SVG" />
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0284c7&height=180&section=header&text=raindrops-0199&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Building%20AI%20products%20%C2%B7%20Studying%20their%20reliability&descAlignY=60&descSize=16&animation=fadeIn" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:0284c7,100:06b6d4&height=180&section=header&text=raindrops-0199&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Building%20AI%20products%20%C2%B7%20Studying%20their%20reliability&descAlignY=60&descSize=16&animation=fadeIn" />
+    <img alt="raindrops-0199" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0284c7&height=180&section=header&text=raindrops-0199&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Building%20AI%20products%20%C2%B7%20Studying%20their%20reliability&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+  </picture>
 </div>
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25px"/> About Me
+- **Building** — Co-founder & CTO, multimodal AI grading & analytics
+- **Research** — DL compiler fuzzing & distributed bug studies
+- **Focus** — Multimodal VLMs, LLM workflows, RL post-training, prompt caching & high-concurrency serving
 
-👨‍💻 Backend Developer & AI Enthusiast
-
-💡 **Focused on:** Building scalable backend systems and AI-powered applications
-
-🔧 **Tech Stack:** Java • Python • C++ | Spring • FastAPI | PyTorch • LangChain
-
-⚡ **Daily Tools:** Docker • Kubernetes • Vim • Linux
-
-🌱 **Currently:** Exploring LLM integration and microservices architecture
+<br />
 
 <div align="center">
-
-## 🛠️ Tech Arsenal
-
-### 💻 Languages
-<p>
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-</p>
-
-### 🚀 Frameworks & Tools
-<p>
-    <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-    <img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white" />
-</p>
-
-### 🗄️ Databases & Infrastructure
-<p>
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-    <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-    <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-</p>
-
-### ⚡ Dev Tools
-<p>
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-    <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" />
-</p>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,pytorch,spring,postgres,redis,rabbitmq,docker,linux,git&theme=dark&perline=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,pytorch,spring,postgres,redis,rabbitmq,docker,linux,git&theme=light&perline=10" />
+    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=py,java,pytorch,spring,postgres,redis,rabbitmq,docker,linux,git&theme=dark&perline=10" />
+  </picture>
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+<br />
 
 <div align="center">
-
-## 📊 GitHub Analytics
-
-<img width="33%" src="https://github-readme-stats.vercel.app/api?username=raindrops-0199&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&text_color=FFF" />
-<a href="https://git.io/streak-stats"><img width="35%" src="https://github-readme-streak-stats.herokuapp.com?user=raindrops-0199&theme=tokyonight&short_numbers=true&date_format=%5BY%20%5DM%20j&exclude_days=Sun%2CSat" alt="GitHub Streak" /></a>
-
-<!--
-<img width="25%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raindrops-0199&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=FFF" />
--->
-<img width="68%" src="https://github-readme-activity-graph.vercel.app/graph?username=raindrops-0199&theme=react-dark&hide_border=true&area=true" />
-
-</div>
-
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-
-<div align="center">
-
-## 🔥 What I'm Up To
-
-🤖 **Building AI-powered applications** with LangChain and LLMs  
-🏗️ **Designing scalable microservices** with Spring Boot  
-📊 **Exploring ML model deployment** and optimization  
-🐳 **Containerizing everything** with Docker & K8s  
-🌟 **Contributing to open source** projects  
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-
-<div align="center">
-
-## 📫 Let's Connect
-
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raindrops-0199)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lkarry0199@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raindrops-0199/raindrops-0199/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raindrops-0199/raindrops-0199/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/raindrops-0199/raindrops-0199/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </div>
